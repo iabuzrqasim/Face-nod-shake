@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+# recorded movement data of real people (personal data) and trained models
+data/
+models/
+results/
